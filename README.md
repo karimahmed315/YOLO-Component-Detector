@@ -21,11 +21,7 @@ The goal was to train a computer vision model to assist in electronic engineerin
 
 ## Results
 
-The model performs with high accuracy, capable of distinguishing between multiple component types in a single frame.
-
-- Precision-Recall Curve:
-- Confusion Matrix:
-- Validation Example:
+The model performs with high accuracy, capable of distinguishing between multiple component types in a single frame. Results folder displays Precision-Recall Curve, Confusion Matrix and Validation Example images.
 
 ## How to Run
 
