@@ -1,0 +1,72 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+*.venv/
+venv/
+ENV/
+env/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+pip-wheel-metadata/
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+
+# Unit test / coverage reports
+.pytest_cache/
+.coverage*
+.tox/
+.nox/
+htmlcov/
+
+# Type checkers
+.mypy_cache/
+.pyre/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Model weights (keep best.pt only)
+*.pt
+!best.pt
+
+# Media and generated artifacts (opt-in commit)
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.bmp
+*.tif
+*.tiff
+
+# Environment files
+.env
+.env.*
